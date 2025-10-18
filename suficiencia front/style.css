@@ -1,0 +1,406 @@
+/* Font imports */
+@import url('https://fonts.googleapis.com/css2?family=Coda:wght@800&family=Inter:wght@400;700&display=swap');
+
+/*cores de fundo e elementos*/
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: rgb(var(--color-offWhite) / var(--tw-bg-opacity));
+    background-color: rgb (248 249 235);
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+main {
+    background: #f9f7ef;
+}
+
+header,
+.hero,
+.green-section {
+    color: #222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 48px 0px 48px;
+    background: #F9F7EF;
+}
+
+header nav ul {
+    display: flex;
+    gap: 42px;
+    justify-content: center;
+    font-size: 1.16em;
+    margin-top: 8px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    padding: 10px;
+    margin-left: 290px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: 540;
+    font-size: 1.04em;
+    padding-top: 6px;
+}
+
+.nav-buttons {
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    gap: 16px;
+}
+
+.nav-buttons button {
+    background: #fff;
+    color: #153622;
+    border: 3px solid #153622;
+    border-radius: 20px;
+    font-weight: 700;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    padding: 16px 22px;
+    box-shadow: 0 4px 32px #15362288;
+    font-size: 1em;
+    transition: background 0.18s;
+}
+
+.nav-buttons button:hover {
+    background: #007C44;
+    color: #fff;
+    border-color: #007C44;
+}
+
+.logo {
+    font-family: 'Coda', Arial, Helvetica, sans-serif;
+    font-size: 2.4em;
+    letter-spacing: 2px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: large;
+}
+
+.header-right img {
+    width: 22px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+.flag {
+    width: 26px;
+    height: auto;
+    vertical-align: middle;
+   
+
+}
+
+.contact {
+    text-decoration: none;
+    color: #222;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    border: none;
+    font-weight: 500;
+    background: none;
+}
+
+.get-started {
+    background: #222;
+    color: #fff;
+    border-radius: 8px;
+    border: none;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    padding: 10px 24px;
+    font-size: 1em;
+    letter-spacing: .5px;
+}
+
+.header-right .bi-caret-down {
+    font-size: 1em;
+    vertical-align: middle;
+    margin-right: 12px;
+    margin-left: 2px;
+    color: #222;
+}
+
+.green-section {
+    background: #153622;
+    border-radius: 50% 50% 0 0 / 77% 77% 0 0;
+    position: relative;
+    min-height: 500px;
+    padding-top: 70px;
+    padding-bottom: 110px;
+    margin-top: 20px;
+    margin-bottom: -105px;
+    overflow: visible;
+}
+
+.menu-bar button {
+    background: #34d07f;
+    color: #fff;
+}
+
+.smile-card {
+    background: #bfefc6;
+    color: #153622;
+    position: absolute;
+    right: 9%;
+    top: 48px;
+    border-radius: 14px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 24px #202f2650;
+    text-align: center;
+    z-index: 4;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-size: 1.07em;
+}
+
+.smile-card .smile {
+    font-size: 2.5em;
+    margin-bottom: 12px;
+}
+
+.smile-card button {
+    margin-top: 14px;
+    background: #153622;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: bold;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    transition: background 0.2s;
+}
+
+.smile-card button:hover {
+    background: #249649;
+}
+
+/*titulo bold e espaçamentos*/
+h1,
+h2 {
+    font-weight: 900;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+section .hero {
+    align-items: center;
+}
+
+.hero {
+    max-width: 880px;
+    margin-top: px;
+    margin-bottom: 50px;
+    text-align: center;
+    padding-top: 22px;
+    background: #f9f7ef;
+}
+
+.hero h1 {
+    margin: 30px 0 25px 0;
+    font-family: 'Coda', Arial, sans-serif;
+    font-weight: 950;
+    font-size: 4.4em;
+    letter-spacing: 2.6px;
+    line-height: 1;
+}
+
+.hero .subtitle {
+    margin-top: 18px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 1.22em;
+    color: #222;
+}
+
+.hero .small-btn {
+    margin-top: 18px;
+    margin-bottom: 26px;
+    background: #ddd9d1;
+    font-family: 'Saira', Arial, Helvetica, sans-serif;
+    font-size: .75em;
+    letter-spacing: .05em;
+    color: #222;
+    font-weight: 200px;
+    padding: 18px 32px;
+    border: 2px #222;
+    border-radius: 22px;
+    display: inline-block;
+    box-shadow: 0 4px 32px #2222;
+    cursor: pointer;
+    opacity: 80%;
+}
+
+.spiral-art {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 320px;
+    height: 320px;
+    margin: 0 auto 20px auto;
+    background: radial-gradient(circle at 59% 50%, #34d07d 52px, #153622 135px, #153622 170px);
+    border-radius: 50%;
+    box-shadow: 0 0 120px 32px #34d07d77, 0 16px 80px #15362288 inset;
+    opacity: 0.92;
+    z-index: 1;
+}
+
+.webstore {
+    position: absolute;
+    left: 50%;
+    top: 320px;
+    transform: translateX(-50%);
+    text-align: center;
+    margin-top: 36px;
+    margin-left: 40px;
+    color: #fff;
+    z-index: 5;
+    width: 100%;
+}
+
+.webstore span {
+    color: #c1e6be;
+    font-size: 0.82em;
+    letter-spacing: 2px;
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size: 1.05em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+}
+
+.webstore h2 {
+    font-family: 'Coda', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 2.4em;
+    margin-top: 5px;
+    color: #fff;
+    letter-spacing: 1px;
+    line-height: 1.11;
+}
+
+/*botões arredondados*/
+button {
+    border-radius: 18px;
+    font-weight: 600;
+    padding: 10px 24px;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+/*layout flex e responsividade*/
+header nav ul {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+}
+
+.menu-bar {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+}
+
+footer {
+    background: #F9F7EF;
+    color: #153622;
+    font-family: 'Roboto', Arial, sans-serif;
+    text-align: left;
+    font-weight: 600;
+    padding: 18px 34px;
+    border-top: 1px solid #e9e7dd;
+    margin-top: 0;
+    font-size: 1.08em;
+    display: flex;
+    gap: 30px;
+}
+
+/*media queries só pra adaptar*/
+@media (max-width: 700px) {
+    .menu-bar {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .hero h1 {
+        font-size: 1.5em;
+    }
+
+    .green-section {
+        padding-top: 30px;
+        border-radius: 0 0 25% 25% / 0 0 38% 38%;
+        min-height: 320px;
+        margin-bottom: 0;
+        padding-bottom: 40px;
+    }
+
+    .nav-buttons,
+    .spiral-art,
+    .webstore,
+    .smile-card {
+        position: static !important;
+        transform: none;
+        margin: 0 auto 18px auto;
+    }
+
+    .spiral-art {
+        width: 170px;
+        height: 170px;
+    }
+
+    .smile-card {
+        position: static;
+        box-shadow: none;
+        margin-top: 18px;
+        width: 90%;
+    }
+
+    .webstore {
+        margin-left: 15px;
+        margin-top: 19px;
+    }
+
+    .nav-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 6px;
+        padding: 12px;
+        font-size: 1em;
+    }
+}
+
+/*icones idioma*/
+.icon-caret .bi-caret-down-fill {
+    display: none;
+}
+
+.icon-caret:hover .bi-caret-down {
+    display: none;
+}
+
+.icon-caret:hover .bi-caret-down-fill {
+    display: inline;
+}
